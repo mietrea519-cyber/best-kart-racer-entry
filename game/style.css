@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #07303c; }
+body {
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  background:
+    radial-gradient(900px 500px at 20% 0%, rgba(64, 224, 208, .35), transparent 60%),
+    radial-gradient(800px 520px at 90% 100%, rgba(255, 127, 80, .28), transparent 60%),
+    linear-gradient(160deg, #0a4256, #062733 70%);
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+canvas {
+  display: block; width: 100%; height: auto; border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55), 0 0 0 4px rgba(255, 255, 255, .14);
+  background: #f2d492; cursor: pointer;
+}
+#hint {
+  position: absolute; left: 50%; bottom: -30px; transform: translateX(-50%);
+  color: #cdeef2; font-size: 13px; letter-spacing: .04em; white-space: nowrap;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .6);
+}
+@media (max-height: 760px) { #hint { display: none; } }
